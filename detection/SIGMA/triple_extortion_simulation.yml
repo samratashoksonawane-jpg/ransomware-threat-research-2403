@@ -1,0 +1,23 @@
+
+title: Synthetic Triple Extortion Research File Creation
+id: 9f6d2a41-7c83-4e52-b931-2403a0030001
+status: test
+description: Detects creation of the harmless triple_extortion_sample.txt research file.
+author: Samrat Ashok Sonawane
+date: 2026/11/30
+
+logsource:
+    product: windows
+    category: file_event
+
+detection:
+    selection:
+        EventID: 11
+        TargetFilename|endswith: '\triple_extortion_sample.txt'
+
+    condition: selection
+
+falsepositives:
+    - Legitimate creation of the research demonstration file.
+
+level: informational

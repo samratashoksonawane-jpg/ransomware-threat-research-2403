@@ -1,0 +1,10 @@
+TRIPLE EXTORTION RESEARCH SIMULATION
+
+TRIPLE_EXTORTION_SIMULATION_001
+
+SIMULATED_TRIPLE_EXTORTION_NOTICE
+
+SYNTHETIC_SERVICE_DISRUPTION
+
+This file contains synthetic research markers only.
+No malware, stolen data, or real extortion activity is present.
