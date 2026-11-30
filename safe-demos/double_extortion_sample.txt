@@ -1,0 +1,8 @@
+DOUBLE EXTORTION RESEARCH SIMULATION
+
+DOUBLE_EXTORTION_SIMULATION_001
+
+SIMULATED_EXTORTION_NOTICE
+
+This file contains synthetic research markers.
+It does not contain malware or stolen information.

@@ -1,0 +1,23 @@
+
+title: Synthetic Double Extortion Research File Creation
+id: 8c9d2e31-4e65-4f37-a931-2403d0020001
+status: test
+description: Detects creation of the harmless double_extortion_sample.txt research file.
+author: Samrat Ashok Sonawane
+date: 2026/11/30
+
+logsource:
+    product: windows
+    category: file_event
+
+detection:
+    selection:
+        EventID: 11
+        TargetFilename|endswith: '\double_extortion_sample.txt'
+
+    condition: selection
+
+falsepositives:
+    - Legitimate creation of the research demonstration file.
+
+level: informational
