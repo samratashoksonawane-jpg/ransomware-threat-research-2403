@@ -1,0 +1,46 @@
+
+title: Synthetic Organization-Aware Research File Creation
+id: 6b8e3f21-9c47-4d52-a841-2403a0040001
+status: test
+description: Detects creation of the harmless organization_aware_sample.txt research file.
+author: Samrat Ashok Sonawane
+date: 2026/11/30
+
+logsource:
+    product: windows
+    category: file_event
+
+detection:
+    selection:
+        EventID: 11
+        TargetFilename|endswith: '\organization_aware_sample.txt'
+
+    condition: selection
+
+falsepositives:
+    - Legitimate creation of the research demonstration file.
+
+level: informational
+
+title: Synthetic Organization-Aware Research File Creation
+id: 6b8e3f21-9c47-4d52-a841-2403a0040001
+status: test
+description: Detects creation of the harmless organization_aware_sample.txt research file.
+author: Samrat Ashok Sonawane
+date: 2026/11/30
+
+logsource:
+    product: windows
+    category: file_event
+
+detection:
+    selection:
+        EventID: 11
+        TargetFilename|endswith: '\organization_aware_sample.txt'
+
+    condition: selection
+
+falsepositives:
+    - Legitimate creation of the research demonstration file.
+
+level: informational

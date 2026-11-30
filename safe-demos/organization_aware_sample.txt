@@ -1,0 +1,10 @@
+ORGANIZATION AWARENESS RESEARCH SIMULATION
+
+ORG_AWARE_SIMULATION_001
+
+SYNTHETIC_CRITICAL_ASSET
+
+SIMULATED_ASSET_ACCESS_ALERT
+
+This file contains synthetic research markers only.
+No real organizational data or malware is present.
