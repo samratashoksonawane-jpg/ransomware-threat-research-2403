@@ -1,0 +1,4 @@
+RESEARCH SIMULATION
+SIMULATION_RANSOM_EVENT_001
+This is harmless synthetic data created for YARA detection testing.
+No malware is present.
