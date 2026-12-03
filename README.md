@@ -1,28 +1,32 @@
-# ransomware-threat-research-2403
-Technical research and defensive detection engineering for four emerging ransomware threat concepts.
-
 # Ransomware Threat Research & Defensive Analysis
+
+Technical research and defensive detection engineering for four emerging ransomware-related threat concepts.
 
 **Student:** Samrat Ashok Sonawane  
 **Student ID:** 2403  
-**Research Division:** Cybersecurity Threat Research Division
+**Research Division:** Cybersecurity Threat Research Division  
+**Repository:** [ransomware-threat-research-2403](https://github.com/samratashoksonawane-jpg/ransomware-threat-research-2403)
 
-## Project Overview
+---
 
-This repository presents a technical study of four assigned ransomware-related research topics, focusing on execution mechanisms, attack vectors, malware behavior, attack-chain analysis, threat detection, and defensive countermeasures.
+## 1. Project Overview
 
-The project emphasizes cybersecurity research, detection engineering, and safe demonstrations. It does not contain functional malware or deployable ransomware.
+This project investigates four assigned ransomware-related research topics, focusing on their technical concepts, potential execution mechanisms, attack vectors, behavioral patterns, attack-chain analysis, detection engineering, and defensive countermeasures.
 
-## Assigned Research Topics
+The project combines technical research with safe, non-destructive demonstrations to explore how security teams can identify and respond to suspicious ransomware-related activity.
 
-1. Reinforcement-Learning Ransomware
-2. AI-Assisted Double-Extortion Ransomware
-3. AI-Assisted Triple-Extortion Ransomware
-4. Organization-Aware Ransomware
+**This repository does not contain functional ransomware or deployable malware.** All demonstrations use synthetic events and harmless test data.
 
-Each topic will be investigated independently, with documented real-world evidence distinguished from conceptual or hypothetical capabilities.
+## 2. Assigned Research Topics
 
-## Project Architecture
+1. **Reinforcement-Learning Ransomware** – Research into how reinforcement-learning concepts could influence adaptive ransomware behavior.
+2. **AI-Assisted Double-Extortion Ransomware** – Analysis of ransomware scenarios combining encryption with data theft and disclosure threats.
+3. **AI-Assisted Triple-Extortion Ransomware** – Analysis of scenarios involving encryption, data exposure threats, and additional pressure mechanisms.
+4. **Organization-Aware Ransomware** – Research into how organization and asset context could influence ransomware-related targeting and prioritization.
+
+Each topic is documented independently. Established ransomware behaviors are distinguished from conceptual or hypothetical AI-assisted capabilities.
+
+## 3. Repository Structure
 
 ```text
 ransomware-threat-research-2403/
@@ -33,70 +37,184 @@ ransomware-threat-research-2403/
 │   ├── ai-assisted-triple-extortion.md
 │   └── organization-aware-ransomware.md
 │
+├── attack-chain/
+│   ├── rl_ransomware_attack_chain.md
+│   ├── double_extortion_attack_chain.md
+│   ├── triple_extortion_attack_chain.md
+│   └── organization_aware_attack_chain.md
+│
 ├── detection/
 │   ├── YARA/
 │   └── SIGMA/
 │
 ├── safe-demos/
-├── attack-chain/
-├── iocs/
-├── documentation/
-├── presentation/
-├── references/
+│   ├── rl_defensive_simulation.py
+│   ├── double_extortion_defensive_demo.py
+│   ├── triple_extortion_defensive_demo.py
+│   ├── organization_aware_defensive_demo.py
+│   └── synthetic test samples
 │
-├── README.md
-└── .gitignore
+├── iocs/
+├── references/
+├── documentation/
+│   └── Technical-Research-Report.md
+│
+├── presentation/
+│   ├── Technical-Research-Presentation.md
+│   └── Samrat_Technical_Research_Presentation.pptx
+│
+└── README.md
 ```
 
-## Research Methodology
+## 4. Research Methodology
 
-The research will cover:
+The research follows a structured approach:
 
-- Technical architecture and execution mechanisms.
-- Malware behavior and attack vectors.
-- MITRE ATT&CK technique mapping where supported by evidence.
+- Technical concept and architecture analysis.
+- Study of potential attack vectors and execution mechanisms.
+- Malware behavior analysis.
+- MITRE ATT&CK technique mapping where relevant.
 - Attack-chain documentation.
-- Indicators of Compromise (IoCs).
-- YARA and Sigma detection engineering.
+- Indicators of Compromise (IoCs), where supported by evidence.
+- YARA and Sigma detection-rule development.
 - Defensive recommendations and mitigation strategies.
-- Safe, non-destructive research demonstrations.
+- Safe demonstrations using synthetic security events.
 
-## Detection and Defensive Engineering
+## 5. Defensive Demonstrations
 
-This project will explore defensive detection approaches, including:
+The repository contains four Python demonstrations.
 
-- File-system and process activity monitoring.
-- Suspicious behavior and event-log analysis.
-- YARA-based pattern detection.
-- Sigma-based security event detection.
-- Incident response and mitigation strategies.
+### Requirements
 
-All detection rules will include their intended scope and testing limitations.
+- Windows, Linux, or another compatible Python environment.
+- Python 3.11 recommended.
+- Git (optional, for cloning the repository).
 
-## Safety and Ethical Considerations
+### Clone the Repository
 
-- No functional ransomware or malware will be distributed.
-- No unauthorized systems will be accessed.
-- Demonstrations will use harmless synthetic data.
-- No real credential theft, data exfiltration, or destructive operations will be performed.
-- Hypothetical malware capabilities will be clearly identified.
-- Research will be conducted in accordance with ethical cybersecurity practices.
+```bash
+git clone https://github.com/samratashoksonawane-jpg/ransomware-threat-research-2403.git
+```
 
-## Project Deliverables
+Move into the project directory:
 
-1. Public GitHub research repository.
-2. Technical walkthrough video (3–5 minutes).
-3. Comprehensive technical research report.
-4. Presentation slides covering all four assigned topics.
+```bash
+cd ransomware-threat-research-2403
+```
 
-## Project Status
+### Run the Demonstrations
 
-**Current Stage:** Repository Setup
+**Topic 1 – Reinforcement-Learning Ransomware**
 
-Research, safe demonstrations, detection rules, and documentation will be added progressively.
+```bash
+py -3.11 safe-demos/rl_defensive_simulation.py
+```
 
-## Author
+Demonstrates a Q-learning model using synthetic security-alert states and investigation-priority decisions.
+
+**Topic 2 – AI-Assisted Double-Extortion Ransomware**
+
+```bash
+py -3.11 safe-demos/double_extortion_defensive_demo.py
+```
+
+Demonstrates rule-based classification of synthetic events associated with encryption, suspicious data transfers, and disclosure threats.
+
+**Topic 3 – AI-Assisted Triple-Extortion Ransomware**
+
+```bash
+py -3.11 safe-demos/triple_extortion_defensive_demo.py
+```
+
+Demonstrates defensive classification of synthetic encryption, possible data-exposure, and availability-pressure indicators.
+
+**Topic 4 – Organization-Aware Ransomware**
+
+```bash
+py -3.11 safe-demos/organization_aware_defensive_demo.py
+```
+
+Demonstrates asset-context risk scoring using synthetic organizational assets and security alerts.
+
+All demonstrations are intended for educational and defensive research purposes.
+
+## 6. Detection Engineering
+
+The project includes detection rules developed using:
+
+- **YARA:** Pattern-based matching against synthetic test samples.
+- **Sigma:** Structured rules for identifying suspicious security-event patterns.
+
+Detection rules are organized under:
+
+```text
+detection/
+├── YARA/
+└── SIGMA/
+```
+
+Sigma rules were checked using the Sigma CLI. YARA rules were tested against their corresponding synthetic samples.
+
+### Important Detection Limitations
+
+- The YARA rules match project-specific synthetic test markers; they are not verified signatures for real ransomware families.
+- Sigma structural validation does not establish detection effectiveness against live production telemetry.
+- The rules have not been tested against real malware samples.
+- Detection results should be treated as research demonstrations, not production-ready security guarantees.
+
+## 7. Defensive Recommendations
+
+The research explores the following defensive measures:
+
+- Endpoint monitoring and suspicious file-activity detection.
+- Centralized security-event logging and analysis.
+- Least-privilege access control and identity protection.
+- Monitoring unusual outbound data transfers.
+- Network segmentation and secure backup practices.
+- Critical-asset identification and risk prioritization.
+- Incident-response planning and recovery testing.
+- User awareness and security monitoring.
+
+## 8. Safety and Ethical Considerations
+
+This project follows a defensive and non-destructive research approach.
+
+- No functional ransomware or malware is distributed.
+- No unauthorized systems are accessed.
+- Demonstrations use harmless synthetic data.
+- No real credential theft or data exfiltration is performed.
+- No destructive encryption or denial-of-service operations are performed.
+- Hypothetical AI-assisted capabilities are not presented as proven real-world malware functionality.
+- Research is intended for cybersecurity education, detection engineering, and defensive awareness.
+
+## 9. Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Research Repository | Public GitHub repository containing all four research topics |
+| Attack-Chain Analysis | Individual attack-chain documentation |
+| Detection Engineering | Four YARA rules and four Sigma rules |
+| Safe Demonstrations | Four Python defensive demonstrations |
+| Technical Report | Consolidated technical research report |
+| Presentation | 15-slide PowerPoint presentation |
+| Walkthrough Video | 3–5 minute technical demonstration |
+
+## 10. Research Limitations
+
+The project is based on technical research, conceptual analysis, and controlled synthetic demonstrations.
+
+The demonstrations do not establish that real ransomware families use the specific AI-assisted capabilities discussed in this project. The double-extortion and triple-extortion demonstrations use rule-based classifiers, while the organization-aware demonstration uses fixed risk scoring. Only the reinforcement-learning demonstration implements Q-learning.
+
+No live ransomware execution, production-system testing, or real-world malware reverse engineering was performed.
+
+## 11. Author
 
 **Samrat Ashok Sonawane**  
-Cybersecurity Threat Research Project  
-Student ID: 2403
+Student ID: 2403  
+Cybersecurity Threat Research Division
+
+GitHub: [samratashoksonawane-jpg](https://github.com/samratashoksonawane-jpg)
+
+---
+
+*For educational and defensive cybersecurity research purposes only.*
